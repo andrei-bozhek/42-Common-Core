@@ -71,3 +71,4 @@ a.out
 __pycache__/
 *.py[codz]
 *$py.class
+.mypy_cache
