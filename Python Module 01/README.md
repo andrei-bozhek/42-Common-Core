@@ -55,5 +55,4 @@ mypy --disallow-untyped-defs ex[0-6]/ft_*.py
 
 ### AI Usage
 
-AI helped explain Python concepts, review the exercises, and update the
-demonstration in `ex6`. It also helped draft the English and Japanese README files.
+AI helped explain Python concepts.

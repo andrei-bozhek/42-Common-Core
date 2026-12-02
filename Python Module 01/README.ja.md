@@ -54,5 +54,4 @@ mypy --disallow-untyped-defs ex[0-6]/ft_*.py
 
 ### AI の利用
 
-Python の概念の確認、演習コードのレビュー、`ex6` の実行例の修正に AI を利用しました。
-英語版と日本語版の README の作成にも利用しました。
+Pythonの概念について説明してもらいました。
