@@ -4,12 +4,21 @@ class Plant:
         self._age = age
         if (age < 0):
             self._age = 0
-            print(f"{self.name}: Error, age can't be negative, so it will be set to zero")
+            print(
+                f"{self.name}: "
+                f"Error, age can't be negative, so it will be set to zero"
+            )
         self._height = height
         if (height < 0):
             self._height = 0
-            print(f"{self.name}: Error, height can't be negative, so it will be set to zero")
-        print(f"Plant created: {self.name}: {self._height}cm, {self._age} days old\n")
+            print(
+                f"{self.name}: "
+                f"Error, height can't be negative, so it will be set to zero"
+            )
+        print(
+            f"Plant created: "
+            f"{self.name}: {self._height}cm, {self._age} days old\n"
+        )
 
     def get_age(self):
         return self._age
@@ -32,12 +41,16 @@ class Plant:
         else:
             print(f"{self.name}: Error, height can't be negative")
             print("Height update rejected\n")
+
     def show(self):
-        print(f"Current state: {self.name}: {self._height}cm, {self._age} days old")
-        
-        
+        print(
+            f"Current state: "
+            f"{self.name}: {self._height}cm, {self._age} days old"
+        )
+
+
 def main():
-    print(f"=== Garden Security System ===")
+    print("=== Garden Security System ===")
     rose = Plant("Rose", 20, 30)
     rose.set_age(90)
     rose.set_height(1000)
@@ -50,6 +63,7 @@ def main():
     rose.show()
     cactus.show()
     sunflower.show()
+
 
 if __name__ == "__main__":
     main()
