@@ -1,22 +1,22 @@
 class Plant:
-    def __init__(self, name, height, age_days):
+    def __init__(self, name: str, height: float, age_days: int) -> None:
         self.name = name
         self.height = height
         self.age_days = age_days
-        self.growth = 0
+        self.growth = 0.0
 
-    def show(self):
+    def show(self) -> None:
         print(f"{self.name}: {self.height}cm, {self.age_days} days old")
 
-    def grow(self):
+    def grow(self) -> None:
         self.height += 0.5
         self.growth += 0.5
 
-    def age(self):
+    def age(self) -> None:
         self.age_days += 1
 
 
-def main():
+def main() -> None:
     rose = Plant("Rose", 12, 5)
     print("=== Garden Plant Registry ===")
     rose.show()

@@ -1,4 +1,4 @@
-def main():
+def main() -> None:
     name = "Rose"
     height = 10
     age = 8
