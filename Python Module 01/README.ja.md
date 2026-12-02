@@ -51,6 +51,8 @@ mypy --disallow-untyped-defs ex[0-6]/ft_*.py
 ## 参考資料
 
 - **42 Code Cultivation の課題文** — 各演習の要件と出力例。[PDF](../subjects/Python%20Module%2001.pdf)
+- **GeeksforGeeks** — Python のオブジェクト指向などを扱うプログラミング解説とコード例。[GeeksforGeeks（英語）](https://www.geeksforgeeks.org/)
+- **W3Schools** — クラスや継承をコード例で学べる Python チュートリアル。[Python チュートリアル（英語）](https://www.w3schools.com/python/)
 
 ### AI の利用
 

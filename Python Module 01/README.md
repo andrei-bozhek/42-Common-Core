@@ -52,6 +52,8 @@ mypy --disallow-untyped-defs ex[0-6]/ft_*.py
 ## Resources
 
 - **42 Code Cultivation subject** — Exercise requirements and sample output. [PDF](../subjects/Python%20Module%2001.pdf)
+- **GeeksforGeeks** — Programming tutorials and examples, including object-oriented Python. [GeeksforGeeks](https://www.geeksforgeeks.org/)
+- **W3Schools** — Python tutorials with examples of classes and inheritance. [Python Tutorial](https://www.w3schools.com/python/)
 
 ### AI Usage
 
