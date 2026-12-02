@@ -35,6 +35,7 @@ This repository documents my projects and progress throughout the curriculum.
 | [get_next_line](./get_next_line/) | Read from a file or standard input one line at a time using buffered reading, static variables, and dynamic memory allocation | [PDF](./subjects/get_next_line.pdf) |
 | [push_swap](./push_swap/) | Sort integers with two stacks and 11 allowed operations, select a strategy based on input disorder, and verify the result with a bonus checker | [PDF](./subjects/push_swap.pdf) |
 | [Python Module 00](./Python%20Module%2000/) | Practice Python input and output, conditionals, loops, recursion, and type annotations with community garden data | [PDF](./subjects/Python%20Module%2000.pdf) |
+| [Python Module 01](./Python%20Module%2001/) | Practice object-oriented Python with classes, encapsulation, inheritance, and per-instance method call counts | [PDF](./subjects/Python%20Module%2001.pdf) |
 
 ## Tests
 
@@ -44,11 +45,13 @@ The Push_swap README includes commands for generating test inputs, measuring ope
 
 The Python Module 00 README shows how to run the supplied test menu and check the exercises with `flake8` and `mypy`. [Python Module 00 instructions](./Python%20Module%2000/README.md#instructions)
 
+The Python Module 01 README shows how to run the exercises directly and check them with `flake8` and `mypy`. [Python Module 01 instructions](./Python%20Module%2001/README.md#instructions)
+
 ## Skills & Technologies
 
 - **Languages:** C, Python
 - **Tools:** Git, Make, Unix shell
-- **Concepts:** Memory management, pointers, algorithms, modular programming, variadic functions, formatted output, file descriptors, buffered reading, static variables, stack operations, adaptive sorting, algorithmic complexity
+- **Concepts:** Memory management, pointers, algorithms, modular programming, variadic functions, formatted output, file descriptors, buffered reading, static variables, stack operations, adaptive sorting, algorithmic complexity, object-oriented programming, encapsulation, inheritance
 
 This section will grow as new projects are completed.
 

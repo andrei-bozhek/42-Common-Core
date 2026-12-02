@@ -36,6 +36,7 @@
 | [get_next_line](./get_next_line/README.ja.md) | バッファを使った読み込み、static 変数、動的メモリ確保を使い、ファイルや標準入力から1行ずつ読み込みます | [PDF](./subjects/get_next_line.pdf) |
 | [push_swap](./push_swap/README.ja.md) | 2 つのスタックと 11 種類の操作で整数を並べ替えます。入力の乱れ度に応じて方法を選び、ボーナス版チェッカーで結果を検証します | [PDF](./subjects/push_swap.pdf) |
 | [Python Module 00](./Python%20Module%2000/README.ja.md) | 菜園のデータを題材に、Python の入出力、条件分岐、ループ、再帰、型注釈を学びます | [PDF](./subjects/Python%20Module%2000.pdf) |
+| [Python Module 01](./Python%20Module%2001/README.ja.md) | クラス、カプセル化、継承、インスタンスごとのメソッド呼び出し回数の集計を通じて、Python のオブジェクト指向を学びます | [PDF](./subjects/Python%20Module%2001.pdf) |
 
 ## テスト
 
@@ -46,11 +47,13 @@ Push_swap の README には、テスト入力の生成、操作数の計測、�
 
 Python Module 00 の README には、付属のテストメニューの起動方法と、`flake8`・`mypy` で確認する手順があります。[Python Module 00 の使用方法](./Python%20Module%2000/README.ja.md#使用方法)
 
+Python Module 01 の README には、各演習の起動方法と、`flake8`・`mypy` で確認する手順があります。[Python Module 01 の使用方法](./Python%20Module%2001/README.ja.md#使用方法)
+
 ## スキルと技術
 
 - **言語:** C、Python
 - **ツール:** Git、Make、Unix シェル
-- **概念:** メモリ管理、ポインタ、アルゴリズム、モジュール化、可変長引数、書式付き出力、ファイルディスクリプタ、バッファを使った読み込み、static 変数、スタック操作、適応型ソート、計算量
+- **概念:** メモリ管理、ポインタ、アルゴリズム、モジュール化、可変長引数、書式付き出力、ファイルディスクリプタ、バッファを使った読み込み、static 変数、スタック操作、適応型ソート、計算量、オブジェクト指向プログラミング、カプセル化、継承
 
 新しいプロジェクトを完了するたびに、この項目も更新していきます。
 
