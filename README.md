@@ -36,6 +36,7 @@ This repository documents my projects and progress throughout the curriculum.
 | [push_swap](./push_swap/) | Sort integers with two stacks and 11 allowed operations, select a strategy based on input disorder, and verify the result with a bonus checker | [PDF](./subjects/push_swap.pdf) |
 | [Python Module 00](./Python%20Module%2000/) | Practice Python input and output, conditionals, loops, recursion, and type annotations with community garden data | [PDF](./subjects/Python%20Module%2000.pdf) |
 | [Python Module 01](./Python%20Module%2001/) | Practice object-oriented Python with classes, encapsulation, inheritance, and per-instance method call counts | [PDF](./subjects/Python%20Module%2001.pdf) |
+| [Python Module 02](./Python%20Module%2002/) | Handle invalid data with built-in exceptions, custom exception classes, and cleanup with `finally` | [PDF](./subjects/Python%20Module%2002.pdf) |
 
 ## Tests
 
@@ -47,11 +48,13 @@ The Python Module 00 README shows how to run the supplied test menu and check th
 
 The Python Module 01 README shows how to run the exercises directly and check them with `flake8` and `mypy`. [Python Module 01 instructions](./Python%20Module%2001/README.md#instructions)
 
+The Python Module 02 README shows how to run the exception handling demonstrations and check the code, including the intentional type error in ex2. [Python Module 02 instructions](./Python%20Module%2002/README.md#instructions)
+
 ## Skills & Technologies
 
 - **Languages:** C, Python
 - **Tools:** Git, Make, Unix shell
-- **Concepts:** Memory management, pointers, algorithms, modular programming, variadic functions, formatted output, file descriptors, buffered reading, static variables, stack operations, adaptive sorting, algorithmic complexity, object-oriented programming, encapsulation, inheritance
+- **Concepts:** Memory management, pointers, algorithms, modular programming, variadic functions, formatted output, file descriptors, buffered reading, static variables, stack operations, adaptive sorting, algorithmic complexity, object-oriented programming, encapsulation, inheritance, exception handling, data validation, custom exceptions, cleanup with `finally`
 
 This section will grow as new projects are completed.
 
