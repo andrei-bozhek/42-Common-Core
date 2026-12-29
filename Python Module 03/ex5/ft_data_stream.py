@@ -21,6 +21,7 @@ ACTIONS = [
 
 Event = tuple[str, str]
 
+
 def gen_event() -> Generator[Event, None, None]:
     while True:
         name = random.choice(PLAYERS)
