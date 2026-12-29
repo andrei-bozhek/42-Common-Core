@@ -49,7 +49,7 @@ def main() -> None:
         this_player_get = get
         for other_player_get, other_get in players:
             if other_player_get != name:
-                this_player_get == this_player_get.difference(other_get)
+                this_player_get = this_player_get.difference(other_get)
         print(f"Only {name} has {this_player_get}")
     print()
 

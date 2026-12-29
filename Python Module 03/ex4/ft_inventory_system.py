@@ -22,7 +22,7 @@ def parse_inventory(args: list[str]) -> dict[str, int]:
         try:
             quantity = int(quantity_text)
         except ValueError as error:
-            print(f"Quantity error for '{name}: {error}")
+            print(f"Quantity error for '{name}': {error}")
             continue
 
         inventory[name] = quantity
