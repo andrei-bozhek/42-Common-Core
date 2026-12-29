@@ -43,9 +43,9 @@ def main() -> None:
         name, action = next(stream)
         print(f"Event {index}: Player {name} {action}")
     events = [next(stream) for _ in range(10)]
-    print(f"Built list of 10 events: {events}")
+    print(f"\nBuilt list of 10 events: {events}")
     for event in consume_event(events):
-        print(f"Got event from list: {event}")
+        print(f"\nGot event from list: {event}")
         print(f"Remains in list: {events}")
 
 
