@@ -72,3 +72,7 @@ __pycache__/
 *.py[codz]
 *$py.class
 .mypy_cache
+
+#"Python Module 04" temp files
+ancient_fragment.txt
+recovered_archive.txt
