@@ -20,7 +20,7 @@ def transform_data(content: str) -> str:
 
 def main() -> None:
     if len(sys.argv) != 2:
-        print("Usage: ft_ancient_text.py <file>")
+        print("Usage: ft_archive_creation.py <file>")
         return
 
     path = sys.argv[1]
