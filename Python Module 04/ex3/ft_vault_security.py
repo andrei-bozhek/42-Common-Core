@@ -27,7 +27,9 @@ def main() -> None:
     print("\nUsing 'secure_archive' to read a directory as a file:")
     print(secure_archive("."))
     print("\nUsing 'secure_archive' to read from a regular file:")
-    success, content = secure_archive(__file__)
+    success, content = secure_archive("ancient_fragment.txt")
+    if not success:
+        success, content = secure_archive(__file__)
     print((success, content))
     if success:
         print("\nUsing 'secure_archive' to write previous content:")
