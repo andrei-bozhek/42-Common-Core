@@ -17,7 +17,7 @@ ACHIEVEMENTS_LIST = [
 
 
 def gen_player_achievements() -> set[str]:
-    count = random.randint(5, 10)
+    count = random.randint(4, 6)
     return set(random.sample(ACHIEVEMENTS_LIST, count))
 
 
