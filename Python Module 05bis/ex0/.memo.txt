@@ -1,0 +1,10 @@
+python3 construct.py                          # Virtual Environment: None detected
+
+python3 -m venv lab_env                       # Создаёт окружение
+source lab_env/bin/activate                   # Выбирает его Python для команд
+deactivate                                    # Деактивирует venv
+
+python3 construct.py                          # Virtual Environment: lab_env
+python3 loading.py                            # В чистом venv пакетов ещё нет
+python3 -m pip install -r requirements.txt    # Установка пакетов зависимостей
+python3 loading.py                            # Теперь покажет версии пакетов
