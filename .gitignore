@@ -76,3 +76,6 @@ __pycache__/
 #"Python Module 04" temp files
 ancient_fragment.txt
 recovered_archive.txt
+
+#"Python Module 05bis" venv
+lab_venv/
