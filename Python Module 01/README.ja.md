@@ -6,46 +6,41 @@
 
 ## 概要
 
-Code Cultivation は、コミュニティ菜園を題材に Python のオブジェクト指向プログラミングを学ぶ課題です。
-7 つの演習を通じて、植物の登録から、成長のシミュレーション、カプセル化、継承、植物ごとの統計までを扱います。
+Python のクラス、インスタンスメソッド、カプセル化、継承、クラスメソッド、静的メソッド。
 
 ## 演習
 
 | 演習 | ソースコード | 内容 |
 | --- | --- | --- |
-| ex0 | [`ft_garden_intro.py`](ex0/ft_garden_intro.py) | スクリプトを直接実行すると、植物の名前、高さ、日齢を表示します。 |
-| ex1 | [`ft_garden_data.py`](ex1/ft_garden_data.py) | 共通の `Plant` クラスで 3 種類の植物を表し、`show()` で情報を表示します。 |
-| ex2 | [`ft_plant_growth.py`](ex2/ft_plant_growth.py) | 7 日間の成長と日齢の変化をシミュレーションし、高さがどれだけ増えたかを表示します。 |
-| ex3 | [`ft_plant_factory.py`](ex3/ft_plant_factory.py) | 5 種類の植物をそれぞれの初期値で作成し、情報を表示します。 |
-| ex4 | [`ft_garden_security.py`](ex4/ft_garden_security.py) | ゲッターとセッターで高さと日齢を管理し、負の値を拒否します。 |
-| ex5 | [`ft_plant_types.py`](ex5/ft_plant_types.py) | `Plant` を継承し、花を咲かせる草花、日陰を作る木、成長に伴って栄養価が上がる野菜を実装します。 |
-| ex6 | [`ft_garden_analytics.py`](ex6/ft_garden_analytics.py) | 植物ごとのメソッドの呼び出し回数を記録し、開花後の種の数の表示、日齢が 1 年を超えたかの判定、名前が未定の植物の作成を行います。 |
+| ex0 | [`ft_garden_intro.py`](ex0/ft_garden_intro.py) | `if __name__ == "__main__"` で直接実行時の処理を指定します。 |
+| ex1 | [`ft_garden_data.py`](ex1/ft_garden_data.py) | インスタンス属性と表示用メソッドを持つ `Plant` クラスを定義します。 |
+| ex2 | [`ft_plant_growth.py`](ex2/ft_plant_growth.py) | メソッドでインスタンス属性を更新し、成長量を求めます。 |
+| ex3 | [`ft_plant_factory.py`](ex3/ft_plant_factory.py) | `__init__` で複数のオブジェクトを初期化します。 |
+| ex4 | [`ft_garden_security.py`](ex4/ft_garden_security.py) | ゲッターとセッターで属性を管理し、更新時に値を検証します。 |
+| ex5 | [`ft_plant_types.py`](ex5/ft_plant_types.py) | `Plant` を継承し、メソッドをオーバーライドします。 |
+| ex6 | [`ft_garden_analytics.py`](ex6/ft_garden_analytics.py) | インスタンスごとにメソッドの呼び出し回数を記録し、クラスメソッドと静的メソッドを定義します。 |
 
 ## 使用方法
 
-Python 3.10 以降を使用します。リポジトリのルートからモジュールのディレクトリへ移動し、
-試したい演習のスクリプトを直接実行します。
+Python 3.10 以降で、モジュールのルートから演習を個別に実行します。
 
 ```sh
-cd "Python Module 01"
+python3 ex0/ft_garden_intro.py
+python3 ex1/ft_garden_data.py
+python3 ex2/ft_plant_growth.py
+python3 ex3/ft_plant_factory.py
+python3 ex4/ft_garden_security.py
+python3 ex5/ft_plant_types.py
 python3 ex6/ft_garden_analytics.py
-```
-
-モジュールのディレクトリで、全 7 演習を順に実行するには次のコマンドを使います。
-
-```sh
-for script in ex[0-6]/ft_*.py; do
-    python3 "$script" || break
-done
 ```
 
 ### コードの確認
 
-`flake8` と `mypy` をインストールした環境で、モジュールのディレクトリから実行します。
+モジュールのルートで実行します。
 
 ```sh
-flake8 ex[0-6]/ft_*.py
-mypy --disallow-untyped-defs ex[0-6]/ft_*.py
+flake8 .
+mypy .
 ```
 
 ## 参考資料

@@ -37,6 +37,8 @@ This repository documents my projects and progress throughout the curriculum.
 | [Python Module 00](./Python%20Module%2000/) | Practice Python input and output, conditionals, loops, recursion, and type annotations with community garden data | [PDF](./subjects/Python%20Module%2000.pdf) |
 | [Python Module 01](./Python%20Module%2001/) | Practice object-oriented Python with classes, encapsulation, inheritance, and per-instance method call counts | [PDF](./subjects/Python%20Module%2001.pdf) |
 | [Python Module 02](./Python%20Module%2002/) | Handle invalid data with built-in exceptions, custom exception classes, and cleanup with `finally` | [PDF](./subjects/Python%20Module%2002.pdf) |
+| [Python Module 03](./Python%20Module%2003/) | Python lists, tuples, sets, dictionaries, generators, and comprehensions | [PDF](./subjects/Python%20Module%2003.pdf) |
+| [Python Module 04](./Python%20Module%2004/) | Text file I/O, standard streams (`stdin`, `stdout`, `stderr`), context managers, and exception handling | [PDF](./subjects/Python%20Module%2004.pdf) |
 
 ## Tests
 
@@ -50,11 +52,13 @@ The Python Module 01 README shows how to run the exercises directly and check th
 
 The Python Module 02 README shows how to run the exception handling demonstrations and check the code, including the intentional type error in ex2. [Python Module 02 instructions](./Python%20Module%2002/README.md#instructions)
 
+For sample inputs and code checks, see [Python Module 03](./Python%20Module%2003/README.md#instructions) and [Python Module 04](./Python%20Module%2004/README.md#instructions).
+
 ## Skills & Technologies
 
 - **Languages:** C, Python
 - **Tools:** Git, Make, Unix shell
-- **Concepts:** Memory management, pointers, algorithms, modular programming, variadic functions, formatted output, file descriptors, buffered reading, static variables, stack operations, adaptive sorting, algorithmic complexity, object-oriented programming, encapsulation, inheritance, exception handling, data validation, custom exceptions, cleanup with `finally`
+- **Concepts:** Memory management, pointers, algorithms, modular programming, variadic functions, formatted output, file descriptors, buffered reading, static variables, stack operations, adaptive sorting, algorithmic complexity, object-oriented programming, encapsulation, inheritance, exception handling, data validation, custom exceptions, cleanup with `finally`, Python collections, generators, file I/O, context managers
 
 This section will grow as new projects are completed.
 

@@ -6,44 +6,44 @@ English | [日本語](README.ja.md)
 
 ## Description
 
-Growing Code introduces Python fundamentals through community garden data.
-The eight exercises cover console input and output, integer arithmetic,
-conditionals, loops, recursion, and type annotations.
+Console I/O, integer arithmetic, conditionals, loops, recursion, and type annotations.
 
 ## Exercises
 
 | Exercise | Source | Task |
 | --- | --- | --- |
-| ex0 | [`ft_hello_garden.py`](ex0/ft_hello_garden.py) | Print a welcome message. |
-| ex1 | [`ft_garden_name.py`](ex1/ft_garden_name.py) | Read a garden name and display it with a status message. |
-| ex2 | [`ft_plot_area.py`](ex2/ft_plot_area.py) | Calculate the area of a rectangular plot. |
-| ex3 | [`ft_harvest_total.py`](ex3/ft_harvest_total.py) | Add three daily harvest weights. |
-| ex4 | [`ft_plant_age.py`](ex4/ft_plant_age.py) | Check whether a plant is more than 60 days old. |
-| ex5 | [`ft_water_reminder.py`](ex5/ft_water_reminder.py) | Recommend watering when more than two days have passed. |
-| ex6 | [Iterative](ex6/ft_count_harvest_iterative.py), [recursive](ex6/ft_count_harvest_recursive.py) | Print each day from 1 through the harvest day using a loop or recursion. Both versions produce the same output. |
-| ex7 | [`ft_seed_inventory.py`](ex7/ft_seed_inventory.py) | Format a seed inventory entry by unit using a function with type annotations. |
+| ex0 | [`ft_hello_garden.py`](ex0/ft_hello_garden.py) | Print a message with `print()`. |
+| ex1 | [`ft_garden_name.py`](ex1/ft_garden_name.py) | Read a name with `input()` and format the output with an f-string. |
+| ex2 | [`ft_plot_area.py`](ex2/ft_plot_area.py) | Convert two inputs to integers and multiply them to calculate area. |
+| ex3 | [`ft_harvest_total.py`](ex3/ft_harvest_total.py) | Convert three daily weights to integers and calculate their sum. |
+| ex4 | [`ft_plant_age.py`](ex4/ft_plant_age.py) | Use `if/else` to check whether a plant is over 60 days old. |
+| ex5 | [`ft_water_reminder.py`](ex5/ft_water_reminder.py) | Compare the days since watering with a two-day threshold. |
+| ex6 | [Iterative](ex6/ft_count_harvest_iterative.py), [recursive](ex6/ft_count_harvest_recursive.py) | Count days using a loop and a recursive function. |
+| ex7 | [`ft_seed_inventory.py`](ex7/ft_seed_inventory.py) | Format inventory by unit using a function with type annotations. |
 
 ## Instructions
 
-Use Python 3.10 or later. Run the supplied test menu from the repository root
-with the exercise directories on Python's import path.
+Run the test menu from the module root with Python 3.10 or later.
 
 ```sh
-cd "Python Module 00"
 PYTHONPATH=ex0:ex1:ex2:ex3:ex4:ex5:ex6:ex7 python3 main.py
 ```
 
-Choose `0` through `7` for one exercise or `a` for all exercises. Option `6`
-prompts for the number of days twice, once per implementation. Option `7`
-supplies sample arguments for packets, grams, area, and an unknown unit.
+Choose `0`–`7` for one exercise or `a` for all exercises. Option `6` runs both implementations.
+
+You can also call an exercise function directly:
+
+```sh
+python3 -c 'from ex0.ft_hello_garden import ft_hello_garden; ft_hello_garden()'
+```
 
 ### Code Checks
 
-With `flake8` and `mypy` installed, run these commands from the module directory.
+From the module root:
 
 ```sh
-flake8 ex[0-7]/ft_*.py
-mypy ex7/ft_seed_inventory.py
+flake8 .
+mypy .
 ```
 
 ## Resources
