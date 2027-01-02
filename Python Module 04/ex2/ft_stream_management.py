@@ -29,14 +29,20 @@ def main() -> None:
 
     try:
         archive = open(path, "r")
-    except OSError as error:
-        print(f"[STDERR] Error opening file '{path}': {error}", file=sys.stderr)
+    except (OSError, UnicodeError) as error:
+        print(
+            f"[STDERR] Error opening file '{path}': {error}",
+            file=sys.stderr
+        )
         return
 
     try:
         content = archive.read()
-    except OSError as error:
-        print(f"[STDERR] Error reading file '{path}': {error}", file=sys.stderr)
+    except (OSError, UnicodeError) as error:
+        print(
+            f"[STDERR] Error reading file '{path}': {error}",
+            file=sys.stderr
+        )
         return
     finally:
         archive.close()
@@ -60,7 +66,7 @@ def main() -> None:
 
     try:
         output = open(destination, "w")
-    except OSError as error:
+    except (OSError, UnicodeError) as error:
         print(f"[STDERR] Error opening file '{destination}': {error}",
               file=sys.stderr)
         print("Data not saved.")
@@ -68,7 +74,7 @@ def main() -> None:
 
     try:
         output.write(transformed)
-    except (OSError, UnicodeEncodeError) as error:
+    except (OSError, UnicodeError) as error:
         print(f"[STDERR] Error writing file '{destination}': {error}",
               file=sys.stderr)
         print("Data not saved.")

@@ -1,4 +1,4 @@
-#! /usr/bit/env python3
+#! /usr/bin/env python3
 
 
 def secure_archive(
@@ -15,7 +15,7 @@ def secure_archive(
             else:
                 archive.write(content)
                 result = "Content successfully written to file"
-    except OSError as error:
+    except (OSError, UnicodeError) as error:
         return False, f"{error}"
     return True, result
 

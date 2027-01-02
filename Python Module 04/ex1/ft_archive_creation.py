@@ -29,13 +29,13 @@ def main() -> None:
 
     try:
         archive = open(path, "r")
-    except OSError as error:
+    except (OSError, UnicodeError) as error:
         print(f"Error opening file '{path}': {error}")
         return
 
     try:
         content = archive.read()
-    except OSError as error:
+    except (OSError, UnicodeError) as error:
         print(f"Error reading file '{path}': {error}")
         return
     finally:
@@ -61,7 +61,7 @@ def main() -> None:
     try:
         archive = open(destination, "w")
         archive.write(transformed)
-    except OSError as error:
+    except (OSError, UnicodeError) as error:
         print(f"Error saving file '{destination}': '{error}'")
         return
     finally:
